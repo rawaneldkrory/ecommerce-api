@@ -5,7 +5,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 1. Clone the repository:
 
@@ -43,9 +43,9 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-## 📌 API Endpoints
+##  API Endpoints
 
-### 🔑 Authentication
+###  Authentication
 
 * `POST /auth/signup` → Register a new user
 * `POST /auth/login` → Log in user
@@ -56,7 +56,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-### 🛍️ Product
+###  Product
 
 * `POST /addProduct` → Add a new product
 * `GET /getAllProducts` → Get all products
@@ -66,7 +66,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-### 🗂️ Category
+###  Category
 
 * `POST /addCategory` → Add new category
 * `GET /getAllCategories` → Get all categories
@@ -76,7 +76,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-### 🛒 Cart
+###  Cart
 
 * `POST /addToCart` → Add product to cart
 * `GET /getUserCart` → Get user’s cart
@@ -86,7 +86,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-### 📦 Order
+###  Order
 
 * `POST /createOrder` → Create a new order
 * `GET /getAllOrders` → Get all orders
@@ -96,7 +96,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-### 🏠 Address
+###  Address
 
 * `POST /addAddress` → Add new address
 * `GET /getAddresses` → Get all addresses
@@ -105,7 +105,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 
 * Node.js
 * Express.js
@@ -116,7 +116,7 @@ Built with **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-## 🧠 Key Features
+##  Key Features
 
 * Secure authentication using **JWT**
 * Password encryption using **bcrypt**
